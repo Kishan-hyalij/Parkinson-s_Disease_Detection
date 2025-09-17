@@ -1,0 +1,2 @@
+# Parkinson-s_Disease_Detection
+Parkinson's_Disease_Detection
